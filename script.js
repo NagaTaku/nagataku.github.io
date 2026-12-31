@@ -51,25 +51,28 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   draw();
 }
 
-/* 朝：目を閉じている → 開ける → 撮れて止まる。画面に入ったら一度だけ流し、押されたら任せる */
+/* 朝：目を閉じている → 開ける → 撮れて止まる。画面に入ったら一度だけ流し、あとはボタンで繰り返せる */
 {
-  const box = $('.wake'), buttons = $$('.steps button');
-  let timers = [];
-  const go = n => {
-    const before = box.dataset.step;
+  const box = $('.wake'), button = $('#wake');
+  const step = n => {
     box.dataset.step = n;
-    buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.go === String(n))));
     box.classList.remove('snap');
-    if (String(n) === '3' && before !== '3') { void box.offsetWidth; box.classList.add('snap'); }
+    if (n === 3) { void box.offsetWidth; box.classList.add('snap'); }
+    button.textContent = n === 3 ? 'もう一度寝る' : '目を開ける';
+    button.disabled = n === 2;
   };
-  const stop = () => { timers.forEach(clearTimeout); timers = []; };
-  buttons.forEach(b => b.addEventListener('click', () => { stop(); watch.disconnect(); go(b.dataset.go); }));
+  const open = () => { step(2); setTimeout(step, 1600, 3); };
+  let auto;
   const watch = new IntersectionObserver(([e]) => {
     if (!e.isIntersecting) return;
     watch.disconnect();
-    timers = [setTimeout(go, 1800, 2), setTimeout(go, 3800, 3)];
+    auto = setTimeout(open, 1600);
   }, { threshold: .6 });
-  if (!still) watch.observe($('.phone', box));
+  button.addEventListener('click', () => {
+    clearTimeout(auto); watch.disconnect();
+    box.dataset.step === '3' ? step(1) : open();
+  });
+  if (!still) watch.observe($('.shoot', box));
 }
 
 /* 昼：使うと残りが減り、なくなると「使用済」になって次のカードが前に出る */

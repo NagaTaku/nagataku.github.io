@@ -63,28 +63,8 @@
   <!-- ───────── 朝：めざパシャ ───────── -->
   <section class="asa-sec" id="asa" data-time="7:00">
     <div class="wrap">
-      <h2><span>撮るまで、</span><span>鳴りやまない。</span></h2>
-
-      <div class="wake" data-step="1">
-        <div class="phone">
-          <img class="s1" src="./img/asa-1.webp" width="720" height="1564" alt="目を閉じた顔に「目を開けてください」と出ている撮影画面" loading="lazy">
-          <img class="s2" src="./img/asa-2.webp" width="720" height="1564" alt="目を開けた顔のまわりで、撮影の輪が進んでいる画面" loading="lazy">
-          <img class="s3" src="./img/asa-3.webp" width="720" height="1564" alt="「おはようございます」と、撮れた写真が出ている画面" loading="lazy">
-          <i class="flash" aria-hidden="true"></i>
-        </div>
-
-        <div class="stickers" aria-hidden="true">
-          <img class="s1" src="./img/sticker-sleepy.webp" width="520" height="473" alt="" loading="lazy">
-          <img class="s2" src="./img/sticker-ring.webp" width="498" height="520" alt="" loading="lazy">
-          <img class="s3" src="./img/sticker-happy.webp" width="520" height="503" alt="" loading="lazy">
-        </div>
-
-        <div class="steps" role="group" aria-label="アラームの止まり方">
-          <button type="button" data-go="1" aria-pressed="true">寝たままだと、撮れない</button>
-          <button type="button" data-go="2" aria-pressed="false">目を開けると、撮れる</button>
-          <button type="button" data-go="3" aria-pressed="false">撮れたら、止まる</button>
-        </div>
-
+      <div class="intro">
+        <h2><span>撮るまで、</span><span>鳴りやまない。</span></h2>
         <div class="about">
           <div class="name"><img src="./img/icon-asa.webp" width="256" height="256" alt=""><h3>めざパシャ</h3></div>
           <p>寝起きの自撮りで止める目覚ましです。布団から顔を上げて、目を開けて、カメラを見る。アラームが止まるころには、もう起きています。</p>
@@ -92,6 +72,38 @@
           <a class="store" href="https://apps.apple.com/jp/app/id6845039669">App Storeで見る</a>
         </div>
       </div>
+
+      <ol class="story wake" data-step="1">
+        <li>
+          <p><b>前の晩</b>時刻を決めて、寝る。</p>
+          <div class="phone"><img src="./img/asa-list.webp" width="600" height="1304" alt="次のアラームが明日の6時30分と出ている画面" loading="lazy"></div>
+        </li>
+        <li class="main">
+          <p><b>朝</b>起きて撮ると、止まる。</p>
+          <div class="shoot">
+            <div class="phone">
+              <img class="s1" src="./img/asa-1.webp" width="720" height="1564" alt="目を閉じた顔に「目を開けてください」と出ている撮影画面" loading="lazy">
+              <img class="s2" src="./img/asa-2.webp" width="720" height="1564" alt="目を開けた顔のまわりで、撮影の輪が進んでいる画面" loading="lazy">
+              <img class="s3" src="./img/asa-3.webp" width="720" height="1564" alt="「おはようございます」と、撮れた写真が出ている画面" loading="lazy">
+              <i class="flash" aria-hidden="true"></i>
+            </div>
+            <div class="stickers" aria-hidden="true">
+              <img class="s1" src="./img/sticker-sleepy.webp" width="520" height="473" alt="" loading="lazy">
+              <img class="s2" src="./img/sticker-ring.webp" width="498" height="520" alt="" loading="lazy">
+              <img class="s3" src="./img/sticker-happy.webp" width="520" height="503" alt="" loading="lazy">
+            </div>
+          </div>
+          <button type="button" class="try-btn" id="wake">目を開ける</button>
+        </li>
+        <li>
+          <p><b>続けると</b>寝起き顔が並んでいく。</p>
+          <div class="phone"><img src="./img/asa-album.webp" width="600" height="1304" alt="寝起き顔の写真が日付つきで並ぶアルバムの画面" loading="lazy"></div>
+        </li>
+        <li>
+          <p><b>月の終わりに</b>1枚にまとめる。</p>
+          <div class="phone"><img src="./img/asa-month.webp" width="600" height="1304" alt="1か月分の寝起き顔を1枚にまとめた画面" loading="lazy"></div>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -99,6 +111,7 @@
   <!-- ───────── 昼：株主優待ストック ───────── -->
   <section class="hiru-sec" id="hiru" data-time="12:15">
     <div class="wrap">
+      <div class="intro">
       <div class="about">
         <h2><span>届いた優待を、</span><span>使い切る。</span></h2>
         <div class="name"><img src="./img/icon-hiru.webp" width="256" height="256" alt=""><h3>株主優待ストック</h3></div>
@@ -107,11 +120,7 @@
         <a class="store" href="https://apps.apple.com/jp/app/id6793589315">App Storeで見る</a>
       </div>
 
-      <div class="wallet">
-        <div class="phone">
-          <img src="./img/hiru-home.webp" width="720" height="1564" alt="残っている優待が、期限の近い順にカードで並ぶ画面" loading="lazy">
-        </div>
-        <div class="try">
+      <div class="try">
           <div class="deck">
             <article class="card" data-left="3000" data-all="5000" data-step="1000" data-unit="円">
               <i class="chip" aria-hidden="true"></i><em>あと18日</em>
@@ -133,9 +142,28 @@
             </article>
             <p class="done">ぜんぶ、使い切りました。</p>
           </div>
-          <button type="button" class="use">1,000円使う</button>
-        </div>
+          <button type="button" class="try-btn use">1,000円使う</button>
       </div>
+      </div>
+
+      <ol class="story">
+        <li>
+          <p><b>届いたら</b>期限を確かめて登録。</p>
+          <div class="phone"><img src="./img/hiru-register.webp" width="600" height="1304" alt="有効期限を確かめる登録画面。金額は前回の内容が入っている" loading="lazy"></div>
+        </li>
+        <li>
+          <p><b>ふだんは</b>期限の近い順に並ぶ。</p>
+          <div class="phone"><img src="./img/hiru-home.webp" width="600" height="1304" alt="残っている優待が、期限の近い順にカードで並ぶ画面" loading="lazy"></div>
+        </li>
+        <li>
+          <p><b>使ったら</b>残りは、自動で計算。</p>
+          <div class="phone"><img src="./img/hiru-balance.webp" width="600" height="1304" alt="優待の残りと使った記録が出ている、会員証のような画面" loading="lazy"></div>
+        </li>
+        <li>
+          <p><b>年の終わりに</b>おトク額をふり返る。</p>
+          <div class="phone"><img src="./img/hiru-savings.webp" width="600" height="1304" alt="今年おトクになった額と、月ごとのグラフの画面" loading="lazy"></div>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -158,6 +186,7 @@
   <section class="yoru-sec" id="yoru" data-time="21:40">
     <img class="table" src="./img/yoru-table.webp" width="2000" height="1500" alt="" loading="lazy">
     <div class="wrap">
+      <div class="intro">
       <div class="about">
         <h2><span>今日の麻雀、</span><span>いくらだった？</span></h2>
         <div class="name"><img src="./img/icon-yoru.webp" width="256" height="256" alt=""><h3>雀績<small>じゃんせき</small></h3></div>
@@ -185,9 +214,26 @@
         <p class="rule">25,000点持ち30,000点返し、ウマ10-20、1,000点50円で計算した見本です。</p>
       </div>
 
-      <div class="phone">
-        <img src="./img/yoru-home.webp" width="720" height="1564" alt="今月の収支と、最近の対局が並ぶホーム画面" loading="lazy">
       </div>
+
+      <ol class="story">
+        <li>
+          <p><b>半荘が終わったら</b>順位と点数を入れる。</p>
+          <div class="phone"><img src="./img/yoru-record.webp" width="600" height="1304" alt="順位と点数を入れると、収支が計算されている記録画面" loading="lazy"></div>
+        </li>
+        <li>
+          <p><b>店を出るころ</b>今日の収支が出ている。</p>
+          <div class="phone"><img src="./img/yoru-day.webp" width="600" height="1304" alt="その日の収支と、半荘ごとの結果が並ぶ画面" loading="lazy"></div>
+        </li>
+        <li>
+          <p><b>月の終わりに</b>勝った日も負けた日も。</p>
+          <div class="phone"><img src="./img/yoru-calendar.webp" width="600" height="1304" alt="日ごとの収支が色分けされた、1か月のカレンダーの画面" loading="lazy"></div>
+        </li>
+        <li>
+          <p><b>続けていくと</b>打ち方が見えてくる。</p>
+          <div class="phone"><img src="./img/yoru-stats.webp" width="600" height="1304" alt="平均着順やトップ率、着順の割合が並ぶ統計画面" loading="lazy"></div>
+        </li>
+      </ol>
     </div>
   </section>
 
