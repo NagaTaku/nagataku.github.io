@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>「つい」に効く、3つのアプリ｜めざパシャ・株主優待ストック・雀績</title>
+  <meta name="description" content="つい二度寝する。つい優待の期限を切らす。つい麻雀の負けを忘れる。そんな「つい」に効くアプリを、個人で作っています。自撮りで止める目覚まし「めざパシャ」、優待を使い切る「株主優待ストック」、麻雀の収支をつける「雀績」。">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- 公開先のURL。引っ越すときは下の3か所を書き換える -->
+  <link rel="canonical" href="https://nagataku.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://nagataku.github.io/">
+  <meta property="og:title" content="「つい」に効く、3つのアプリ">
+  <meta property="og:description" content="つい二度寝する朝に、つい期限を切らす昼に、つい負けを忘れる夜に。">
+  <meta property="og:image" content="https://nagataku.github.io/img/ogp.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="./img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./img/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Tokumin:wght@800&display=swap">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+
+<main>
+
+  <!-- ───────── はじまり ───────── -->
+  <section class="hero" id="top" data-time="6:30">
+    <div class="hero-head">
+      <h1><span>「つい」に効く、</span><span>3つのアプリ。</span></h1>
+      <p>朝、昼、夜。一日のどこかでやってしまう「つい」のために、iPhoneのアプリを個人で作っています。</p>
+    </div>
+
+    <!-- 見ている人の時刻に合わせて、朝・昼・夜のどれかが広く開く（script.js） -->
+    <div class="panels" data-now="asa">
+      <a class="panel asa" href="#asa">
+        <img src="./img/hero-asa.webp" width="1100" height="1773" alt="夜明け前の寝室で、鳴っているスマホの横で眠り続けるナマケモノ" fetchpriority="high">
+        <strong>つい、二度寝する。</strong>
+        <span class="who"><img src="./img/icon-asa.webp" width="256" height="256" alt=""><b>めざパシャ</b><small>自撮りで止める目覚まし</small></span>
+      </a>
+      <a class="panel hiru" href="#hiru">
+        <img src="./img/hero-hiru.webp" width="1100" height="1773" alt="金色の縁取りがついた、株主優待のカード3枚">
+        <strong>つい、期限を切らす。</strong>
+        <span class="who"><img src="./img/icon-hiru.webp" width="256" height="256" alt=""><b>株主優待ストック</b><small>優待の期限と残りの管理</small></span>
+      </a>
+      <a class="panel yoru" href="#yoru">
+        <img src="./img/hero-yoru.webp" width="1100" height="1766" alt="雨上がりの路地に、灯りのついた雀荘が3軒並ぶ夜の風景">
+        <strong>つい、負けを忘れる。</strong>
+        <span class="who"><img src="./img/icon-yoru.webp" width="256" height="256" alt=""><b>雀績</b><small>麻雀の収支と成績</small></span>
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ───────── 朝：めざパシャ ───────── -->
+  <section class="asa-sec" id="asa" data-time="7:00">
+    <div class="wrap">
+      <h2><span>撮るまで、</span><span>鳴りやまない。</span></h2>
+
+      <div class="wake" data-step="1">
+        <div class="phone">
+          <img class="s1" src="./img/asa-1.webp" width="720" height="1564" alt="目を閉じた顔に「目を開けてください」と出ている撮影画面" loading="lazy">
+          <img class="s2" src="./img/asa-2.webp" width="720" height="1564" alt="目を開けた顔のまわりで、撮影の輪が進んでいる画面" loading="lazy">
+          <img class="s3" src="./img/asa-3.webp" width="720" height="1564" alt="「おはようございます」と、撮れた写真が出ている画面" loading="lazy">
+          <i class="flash" aria-hidden="true"></i>
+        </div>
+
+        <div class="stickers" aria-hidden="true">
+          <img class="s1" src="./img/sticker-sleepy.webp" width="520" height="473" alt="" loading="lazy">
+          <img class="s2" src="./img/sticker-ring.webp" width="498" height="520" alt="" loading="lazy">
+          <img class="s3" src="./img/sticker-happy.webp" width="520" height="503" alt="" loading="lazy">
+        </div>
+
+        <div class="steps" role="group" aria-label="アラームの止まり方">
+          <button type="button" data-go="1" aria-pressed="true">寝たままだと、撮れない</button>
+          <button type="button" data-go="2" aria-pressed="false">目を開けると、撮れる</button>
+          <button type="button" data-go="3" aria-pressed="false">撮れたら、止まる</button>
+        </div>
+
+        <div class="about">
+          <div class="name"><img src="./img/icon-asa.webp" width="256" height="256" alt=""><h3>めざパシャ</h3></div>
+          <p>寝起きの自撮りで止める目覚ましです。布団から顔を上げて、目を開けて、カメラを見る。アラームが止まるころには、もう起きています。</p>
+          <p>撮った寝起き顔は、日付つきでアルバムに残ります。見返すと、ちょっと笑えます。写真が開発者に送られることはありません。</p>
+          <a class="store" href="https://apps.apple.com/jp/app/id6845039669">App Storeで見る</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ───────── 昼：株主優待ストック ───────── -->
+  <section class="hiru-sec" id="hiru" data-time="12:15">
+    <div class="wrap">
+      <div class="about">
+        <h2><span>届いた優待を、</span><span>使い切る。</span></h2>
+        <div class="name"><img src="./img/icon-hiru.webp" width="256" height="256" alt=""><h3>株主優待ストック</h3></div>
+        <p>株主優待の期限と残りを、まとめて持っておくアプリです。一度登録しておけば、次に届いたときは期限を確かめるだけ。</p>
+        <p>優待は一枚ずつ、会員証のようなカードになります。しまい込んで忘れるものから、財布に入れて使いたいものへ。入力した内容を、外部に送ることはありません。</p>
+        <a class="store" href="https://apps.apple.com/jp/app/id6793589315">App Storeで見る</a>
+      </div>
+
+      <div class="wallet">
+        <div class="phone">
+          <img src="./img/hiru-home.webp" width="720" height="1564" alt="残っている優待が、期限の近い順にカードで並ぶ画面" loading="lazy">
+        </div>
+        <div class="try">
+          <div class="deck">
+            <article class="card" data-left="3000" data-all="5000" data-step="1000" data-unit="円">
+              <i class="chip" aria-hidden="true"></i><em>あと18日</em>
+              <p><small>残り</small><b>3,000円</b></p>
+              <i class="gauge" aria-hidden="true"><i style="width:60%"></i></i>
+              <h4>お食事券</h4><i class="stamp" aria-hidden="true">使用済</i>
+            </article>
+            <article class="card" data-left="2" data-all="3" data-step="1" data-unit="枚">
+              <i class="chip" aria-hidden="true"></i><em>あと41日</em>
+              <p><small>残り</small><b>2枚</b></p>
+              <i class="gauge" aria-hidden="true"><i style="width:66.6%"></i></i>
+              <h4>お買物割引券</h4><i class="stamp" aria-hidden="true">使用済</i>
+            </article>
+            <article class="card" data-left="1" data-all="1" data-step="1" data-unit="枚">
+              <i class="chip" aria-hidden="true"></i><em>あと96日</em>
+              <p><small>残り</small><b>1枚</b></p>
+              <i class="gauge" aria-hidden="true"><i style="width:100%"></i></i>
+              <h4>一日ご招待券</h4><i class="stamp" aria-hidden="true">使用済</i>
+            </article>
+            <p class="done">ぜんぶ、使い切りました。</p>
+          </div>
+          <button type="button" class="use">1,000円使う</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ───────── 日が暮れる ───────── -->
+  <div class="dusk" data-time="17:40" aria-hidden="true">
+    <svg viewBox="0 0 1440 460" preserveAspectRatio="xMidYMax slice">
+      <circle cx="1010" cy="330" r="74" fill="#ffd9a0"/>
+      <path fill="#7d4763" d="M0 350l90-26 120 14 130-40 150 34 170-30 140 26 160-38 150 34 130-22 200 40v158H0z"/>
+      <path fill="#432c4e" d="M0 392h60v-44h84v28h52v-64h70v80h58l64-34 64 34h70v-52h96v52h70l58-30 58 30h60v-78h64v46h88v32h52l70-36 70 36h64v-60h76v60h92v68H0z"/>
+      <g fill="none" stroke="#1b1a26" stroke-width="2"><path d="M-40 176Q160 262 330 170Q730 300 1054 145Q1290 240 1500 160M-40 200Q160 284 418 170Q760 306 1142 145Q1310 228 1500 180"/><path d="M-40 214Q160 298 372 192Q750 330 1096 167Q1300 262 1500 206"/></g>
+      <g fill="#1b1a26"><path d="M366 130h11v330h-11zM326 170h92v7h-92zM334 192h76v6h-76zM380 208h18v38h-18z"/><path d="M1090 106h11v354h-11zM1050 145h92v7h-92zM1058 167h76v6h-76zM1104 182h18v38h-18z"/></g>
+      <path fill="#0d1117" d="M0 432l44-26h150l44 26h34l30-18h190l40 24h70l52-32h176l52 32h64l34-20h168l34 20h60l46-28h160l38 24v26H0z"/>
+      <g fill="#ffc870"><path d="M84 360h12v14h-12zM214 328h12v14h-12zM236 328h12v14h-12zM540 356h12v14h-12zM564 356h12v14h-12zM588 356h12v14h-12zM880 330h12v14h-12zM880 354h12v14h-12zM904 330h12v14h-12zM950 374h12v14h-12zM1290 348h12v14h-12zM1314 348h12v14h-12zM1314 372h12v14h-12z"/></g>
+    </svg>
+  </div>
+
+
+  <!-- ───────── 夜：雀績 ───────── -->
+  <section class="yoru-sec" id="yoru" data-time="21:40">
+    <img class="table" src="./img/yoru-table.webp" width="2000" height="1500" alt="" loading="lazy">
+    <div class="wrap">
+      <div class="about">
+        <h2><span>今日の麻雀、</span><span>いくらだった？</span></h2>
+        <div class="name"><img src="./img/icon-yoru.webp" width="256" height="256" alt=""><h3>雀績<small>じゃんせき</small></h3></div>
+        <p>雀荘での収支と成績をつけるアプリです。半荘が終わったら、順位と点数を入れるだけ。ウマもオカもチップも、計算はアプリがやります。</p>
+        <p>勝った日も、負けた日も。残しておくと、自分の打ち方が数字で見えてきます。</p>
+        <a class="store" href="https://apps.apple.com/jp/app/id6761286566">App Storeで見る</a>
+      </div>
+
+      <div class="score">
+        <p class="cap">きょうの収支</p>
+        <output class="total" id="total">+¥7,700</output>
+        <dl>
+          <div><dt>半荘</dt><dd id="games">5</dd></div>
+          <div><dt>合計pt</dt><dd id="points">+154</dd></div>
+          <div><dt>平均着順</dt><dd id="average">1.60</dd></div>
+        </dl>
+        <div class="bars" id="bars" aria-hidden="true"></div>
+        <p class="ask" id="ask">次の半荘は、何着でしたか。</p>
+        <div class="ranks" role="group" aria-labelledby="ask">
+          <button type="button" data-rank="1">1<small>着</small></button>
+          <button type="button" data-rank="2">2<small>着</small></button>
+          <button type="button" data-rank="3">3<small>着</small></button>
+          <button type="button" data-rank="4">4<small>着</small></button>
+        </div>
+        <p class="rule">25,000点持ち30,000点返し、ウマ10-20、1,000点50円で計算した見本です。</p>
+      </div>
+
+      <div class="phone">
+        <img src="./img/yoru-home.webp" width="720" height="1564" alt="今月の収支と、最近の対局が並ぶホーム画面" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ───────── おわり ───────── -->
+  <section class="end" id="end" data-time="23:50">
+    <div class="wrap">
+      <h2><span>あしたの「つい」に、</span><span>間に合うように。</span></h2>
+      <p>どのアプリも、公開したあとも手を入れ続けています。いまできることの一覧は、それぞれのApp Storeのページにあります。</p>
+
+      <ul>
+        <li>
+          <img src="./img/icon-asa.webp" width="256" height="256" alt="" loading="lazy">
+          <div><h3>めざパシャ</h3><p>自撮りで止める目覚まし</p></div>
+          <nav aria-label="めざパシャ"><a class="store" href="https://apps.apple.com/jp/app/id6845039669">App Storeで見る</a><a href="https://nagataku.github.io/mezapasha-support/">サポート</a><a href="https://nagataku.github.io/mezapasha-support/privacy/">プライバシー</a></nav>
+        </li>
+        <li>
+          <img src="./img/icon-hiru.webp" width="256" height="256" alt="" loading="lazy">
+          <div><h3>株主優待ストック</h3><p>優待の期限と残りの管理</p></div>
+          <nav aria-label="株主優待ストック"><a class="store" href="https://apps.apple.com/jp/app/id6793589315">App Storeで見る</a><a href="https://nagataku.github.io/yutai-stock-support/">サポート</a><a href="https://nagataku.github.io/yutai-stock-support/privacy/">プライバシー</a></nav>
+        </li>
+        <li>
+          <img src="./img/icon-yoru.webp" width="256" height="256" alt="" loading="lazy">
+          <div><h3>雀績</h3><p>麻雀の収支と成績</p></div>
+          <nav aria-label="雀績"><a class="store" href="https://apps.apple.com/jp/app/id6761286566">App Storeで見る</a><a href="https://nagataku.github.io/mahjong-note-support/">サポート</a><a href="https://nagataku.github.io/mahjong-note-support/privacy-policy.html">プライバシー</a></nav>
+        </li>
+      </ul>
+
+      <footer>
+        <p>画面の内容は見本です。寝起き写真の人物は、AIで作った実在しない人物です。</p>
+        <p>Apple、App Store、iPhoneは、Apple Inc.の商標です。</p>
+      </footer>
+    </div>
+  </section>
+
+</main>
+
+<!-- 一日の時計。スクロールに合わせて時刻と太陽が進む -->
+<nav class="clock" aria-label="ページ内の移動">
+  <a class="now" href="#top" aria-label="はじめに戻る">
+    <svg viewBox="0 0 48 26" aria-hidden="true"><path d="M3 23a21 21 0 0 1 42 0" fill="none" stroke="#ffffff80" stroke-width="2" stroke-linecap="round"/><circle id="sun" cx="6" cy="16" r="4.5" fill="#ff8a6e"/></svg>
+    <span id="time">6:30</span>
+  </a>
+  <a href="#asa">朝</a><a href="#hiru">昼</a><a href="#yoru">夜</a>
+</nav>
+
+</body>
+</html>
